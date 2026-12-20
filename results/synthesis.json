@@ -1,0 +1,25 @@
+{
+  "target": "Xilinx 7-series primitive mapping",
+  "tool": "Yosys 0.72+34 (git sha1 f91aacab1, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)",
+  "top": "steelvision_top",
+  "total_primitives": 756,
+  "lut_count": 417,
+  "flip_flops": 219,
+  "dsp": 1,
+  "block_ram": 0,
+  "distributed_ram": 14,
+  "primitives": {
+    "CARRY4": 77,
+    "DSP48E1": 1,
+    "FDRE": 219,
+    "INV": 28,
+    "LUT2": 129,
+    "LUT3": 91,
+    "LUT4": 58,
+    "LUT5": 68,
+    "LUT6": 71,
+    "RAM32M": 2,
+    "RAM64M": 12
+  },
+  "timing": null
+}

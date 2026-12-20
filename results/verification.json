@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "tiles": 64,
+  "activations": 50176,
+  "unit_tests": "UNIT PASS: 12 arithmetic cases, 9 decisions and reset",
+  "clock_hz": 100000000,
+  "cases": [
+    {
+      "case": "Trained ROM",
+      "tiles": 52,
+      "activations": 40768,
+      "pooled_values": 208,
+      "scores": 52,
+      "cycles_per_tile": 8105,
+      "injected_stalls_per_tile": 0,
+      "wall_seconds": 1.362
+    },
+    {
+      "case": "Arithmetic stress ROM",
+      "tiles": 12,
+      "activations": 9408,
+      "pooled_values": 48,
+      "scores": 12,
+      "cycles_per_tile": 8108,
+      "injected_stalls_per_tile": 3,
+      "wall_seconds": 0.378
+    }
+  ],
+  "waveform": "inspection.vcd"
+}

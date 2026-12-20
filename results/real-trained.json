@@ -1,0 +1,55 @@
+{
+  "dataset": "SteelBlastQC V1 / group-separated pilot",
+  "doi": "https://doi.org/10.34894/EKZNN0",
+  "seed": 2091,
+  "best_epoch": 78,
+  "validation_loss": 0.5911815762519836,
+  "split_images": {
+    "train": 142,
+    "val": 32,
+    "test": 60
+  },
+  "source_photo_groups": {
+    "train": 36,
+    "val": 8,
+    "test": 15
+  },
+  "fp32": {
+    "confusion_matrix": [
+      [
+        31,
+        4
+      ],
+      [
+        5,
+        20
+      ]
+    ],
+    "accuracy": 0.85,
+    "precision": 0.8333333333333334,
+    "recall": 0.8,
+    "f1": 0.8163265306122449,
+    "false_positive_rate": 0.11428571428571428,
+    "false_negative_rate": 0.2
+  },
+  "int8_rtl": {
+    "confusion_matrix": [
+      [
+        31,
+        4
+      ],
+      [
+        5,
+        20
+      ]
+    ],
+    "accuracy": 0.85,
+    "precision": 0.8333333333333334,
+    "recall": 0.8,
+    "f1": 0.8163265306122449,
+    "false_positive_rate": 0.11428571428571428,
+    "false_negative_rate": 0.2
+  },
+  "rtl_tiles": 480,
+  "rtl_reference_mismatches": 0
+}

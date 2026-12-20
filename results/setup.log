@@ -1,0 +1,217 @@
+Requirement already satisfied: numpy==2.2.6 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from -r requirements.txt (line 1)) (2.2.6)
+Requirement already satisfied: pillow==11.3.0 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from -r requirements.txt (line 2)) (11.3.0)
+Requirement already satisfied: streamlit==1.49.1 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from -r requirements.txt (line 3)) (1.49.1)
+Requirement already satisfied: pytest==8.4.2 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from -r requirements.txt (line 4)) (8.4.2)
+Requirement already satisfied: certifi==2026.11.20 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from -r requirements.txt (line 5)) (2026.11.20)
+Requirement already satisfied: altair!=5.4.0,!=5.4.1,<6,>=4.0 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from streamlit==1.49.1->-r requirements.txt (line 3)) (5.5.0)
+Requirement already satisfied: blinker<2,>=1.5.0 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from streamlit==1.49.1->-r requirements.txt (line 3)) (1.9.0)
+Requirement already satisfied: cachetools<7,>=4.0 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from streamlit==1.49.1->-r requirements.txt (line 3)) (6.2.6)
+Requirement already satisfied: click<9,>=7.0 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from streamlit==1.49.1->-r requirements.txt (line 3)) (8.5.1)
+Requirement already satisfied: packaging<26,>=20 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from streamlit==1.49.1->-r requirements.txt (line 3)) (25.0)
+Requirement already satisfied: pandas<3,>=1.4.0 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from streamlit==1.49.1->-r requirements.txt (line 3)) (2.3.3)
+Requirement already satisfied: protobuf<7,>=3.20 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from streamlit==1.49.1->-r requirements.txt (line 3)) (6.33.6)
+Requirement already satisfied: pyarrow>=7.0 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from streamlit==1.49.1->-r requirements.txt (line 3)) (26.0.1)
+Requirement already satisfied: requests<3,>=2.27 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from streamlit==1.49.1->-r requirements.txt (line 3)) (2.34.2)
+Requirement already satisfied: tenacity<10,>=8.1.0 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from streamlit==1.49.1->-r requirements.txt (line 3)) (9.2.1)
+Requirement already satisfied: toml<2,>=0.10.1 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from streamlit==1.49.1->-r requirements.txt (line 3)) (0.10.2)
+Requirement already satisfied: typing-extensions<5,>=4.4.0 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from streamlit==1.49.1->-r requirements.txt (line 3)) (4.16.0)
+Requirement already satisfied: watchdog<7,>=2.1.5 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from streamlit==1.49.1->-r requirements.txt (line 3)) (6.0.0)
+Requirement already satisfied: gitpython!=3.1.19,<4,>=3.0.7 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from streamlit==1.49.1->-r requirements.txt (line 3)) (3.2.1)
+Requirement already satisfied: pydeck<1,>=0.8.0b4 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from streamlit==1.49.1->-r requirements.txt (line 3)) (0.9.4)
+Requirement already satisfied: tornado!=6.5.0,<7,>=6.0.3 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from streamlit==1.49.1->-r requirements.txt (line 3)) (6.6.2)
+Requirement already satisfied: colorama>=0.4 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from pytest==8.4.2->-r requirements.txt (line 4)) (0.4.6)
+Requirement already satisfied: iniconfig>=1 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from pytest==8.4.2->-r requirements.txt (line 4)) (2.3.1)
+Requirement already satisfied: pluggy<2,>=1.5 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from pytest==8.4.2->-r requirements.txt (line 4)) (1.7.0)
+Requirement already satisfied: pygments>=2.7.2 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from pytest==8.4.2->-r requirements.txt (line 4)) (2.21.0)
+Requirement already satisfied: jinja2 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from altair!=5.4.0,!=5.4.1,<6,>=4.0->streamlit==1.49.1->-r requirements.txt (line 3)) (3.1.6)
+Requirement already satisfied: jsonschema>=3.0 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from altair!=5.4.0,!=5.4.1,<6,>=4.0->streamlit==1.49.1->-r requirements.txt (line 3)) (4.26.0)
+Requirement already satisfied: narwhals>=1.14.2 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from altair!=5.4.0,!=5.4.1,<6,>=4.0->streamlit==1.49.1->-r requirements.txt (line 3)) (2.31.0)
+Requirement already satisfied: gitdb<5,>=4.0.1 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from gitpython!=3.1.19,<4,>=3.0.7->streamlit==1.49.1->-r requirements.txt (line 3)) (4.0.12)
+Requirement already satisfied: python-dateutil>=2.8.2 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from pandas<3,>=1.4.0->streamlit==1.49.1->-r requirements.txt (line 3)) (4.0.0)
+Requirement already satisfied: pytz>=2020.1 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from pandas<3,>=1.4.0->streamlit==1.49.1->-r requirements.txt (line 3)) (2026.6)
+Requirement already satisfied: tzdata>=2022.7 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from pandas<3,>=1.4.0->streamlit==1.49.1->-r requirements.txt (line 3)) (2026.6)
+Requirement already satisfied: charset_normalizer<4,>=2 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from requests<3,>=2.27->streamlit==1.49.1->-r requirements.txt (line 3)) (3.5.3)
+Requirement already satisfied: idna<4,>=2.5 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from requests<3,>=2.27->streamlit==1.49.1->-r requirements.txt (line 3)) (3.22)
+Requirement already satisfied: urllib3<3,>=1.26 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from requests<3,>=2.27->streamlit==1.49.1->-r requirements.txt (line 3)) (2.8.1)
+Requirement already satisfied: smmap<6,>=3.0.1 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from gitdb<5,>=4.0.1->gitpython!=3.1.19,<4,>=3.0.7->streamlit==1.49.1->-r requirements.txt (line 3)) (5.0.3)
+Requirement already satisfied: MarkupSafe>=2.0 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from jinja2->altair!=5.4.0,!=5.4.1,<6,>=4.0->streamlit==1.49.1->-r requirements.txt (line 3)) (3.0.3)
+Requirement already satisfied: attrs>=22.2.0 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<6,>=4.0->streamlit==1.49.1->-r requirements.txt (line 3)) (26.1.0)
+Requirement already satisfied: jsonschema-specifications>=2023.03.6 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<6,>=4.0->streamlit==1.49.1->-r requirements.txt (line 3)) (2025.9.1)
+Requirement already satisfied: referencing>=0.28.4 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<6,>=4.0->streamlit==1.49.1->-r requirements.txt (line 3)) (0.37.0)
+Requirement already satisfied: rpds-py>=0.25.0 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<6,>=4.0->streamlit==1.49.1->-r requirements.txt (line 3)) (2026.9.1)
+
+[notice] A new release of pip is available: 24.3.1 -> 26.3.1
+[notice] To update, run: D:\new_chelli\SteelVision-SoC\.venv\Scripts\python.exe -m pip install --upgrade pip
+Looking in indexes: https://download.pytorch.org/whl/cpu
+Requirement already satisfied: torch==2.8.0 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (2.8.0+cpu)
+Requirement already satisfied: filelock in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from torch==2.8.0) (4.6.1)
+Requirement already satisfied: typing-extensions>=4.10.0 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from torch==2.8.0) (4.16.0)
+Requirement already satisfied: sympy>=1.13.3 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from torch==2.8.0) (1.14.0)
+Requirement already satisfied: networkx in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from torch==2.8.0) (3.7)
+Requirement already satisfied: jinja2 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from torch==2.8.0) (3.1.6)
+Requirement already satisfied: fsspec in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from torch==2.8.0) (2026.9.0)
+Requirement already satisfied: setuptools in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from torch==2.8.0) (78.1.0)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from sympy>=1.13.3->torch==2.8.0) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in d:\new_chelli\steelvision-soc\.venv\lib\site-packages (from jinja2->torch==2.8.0) (3.0.3)
+
+[notice] A new release of pip is available: 24.3.1 -> 26.3.1
+[notice] To update, run: D:\new_chelli\SteelVision-SoC\.venv\Scripts\python.exe -m pip install --upgrade pip
+{
+  "status": "PASS",
+  "tiles": 64,
+  "activations": 50176,
+  "unit_tests": "UNIT PASS: 12 arithmetic cases, 9 decisions and reset",
+  "clock_hz": 100000000,
+  "cases": [
+    {
+      "case": "Trained ROM",
+      "tiles": 52,
+      "activations": 40768,
+      "pooled_values": 208,
+      "scores": 52,
+      "cycles_per_tile": 8105,
+      "injected_stalls_per_tile": 0,
+      "wall_seconds": 2.15
+    },
+    {
+      "case": "Arithmetic stress ROM",
+      "tiles": 12,
+      "activations": 9408,
+      "pooled_values": 48,
+      "scores": 12,
+      "cycles_per_tile": 8108,
+      "injected_stalls_per_tile": 3,
+      "wall_seconds": 0.523
+    }
+  ],
+  "waveform": "inspection.vcd"
+}
+.....                                                                    [100%]
+5 passed in 4.62s
+{
+  "target": "Xilinx 7-series primitive mapping",
+  "tool": "Yosys 0.72+34 (git sha1 f91aacab1, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)",
+  "top": "steelvision_top",
+  "total_primitives": 756,
+  "lut_count": 417,
+  "flip_flops": 219,
+  "dsp": 1,
+  "block_ram": 0,
+  "distributed_ram": 14,
+  "primitives": {
+    "CARRY4": 77,
+    "DSP48E1": 1,
+    "FDRE": 219,
+    "INV": 28,
+    "LUT2": 129,
+    "LUT3": 91,
+    "LUT4": 58,
+    "LUT5": 68,
+    "LUT6": 71,
+    "RAM32M": 2,
+    "RAM64M": 12
+  },
+  "timing": null
+}
+{
+  "dataset": "SteelBlastQC V1 (DataverseNL)",
+  "doi": "https://doi.org/10.34894/EKZNN0",
+  "license": "CC BY 4.0",
+  "seed": 2026,
+  "evaluation": "External zero-shot diagnostic, max of eight RTL tile logits per labeled image",
+  "original_images": 64,
+  "rtl_tiles": 512,
+  "rtl_reference_mismatches": 0,
+  "binary_at_zero": {
+    "confusion_matrix": [
+      [
+        2,
+        30
+      ],
+      [
+        3,
+        29
+      ]
+    ],
+    "accuracy": 0.484375,
+    "precision": 0.4915254237288136,
+    "recall": 0.90625,
+    "f1": 0.6373626373626373,
+    "false_positive_rate": 0.9375,
+    "false_negative_rate": 0.09375
+  },
+  "accept_reject_cutoffs": [
+    0.35,
+    0.65
+  ],
+  "sort_counts_by_ground_truth": {
+    "good": {
+      "REJECT": 27,
+      "REVIEW": 3,
+      "ACCEPT": 2
+    },
+    "not-good": {
+      "ACCEPT": 3,
+      "REJECT": 28,
+      "REVIEW": 1
+    }
+  }
+}
+train 142 images across 36 source photos
+val    32 images across  8 source photos
+test   60 images across 15 source photos
+{
+  "dataset": "SteelBlastQC V1 / group-separated pilot",
+  "doi": "https://doi.org/10.34894/EKZNN0",
+  "seed": 2091,
+  "best_epoch": 78,
+  "validation_loss": 0.5911815762519836,
+  "split_images": {
+    "train": 142,
+    "val": 32,
+    "test": 60
+  },
+  "source_photo_groups": {
+    "train": 36,
+    "val": 8,
+    "test": 15
+  },
+  "fp32": {
+    "confusion_matrix": [
+      [
+        31,
+        4
+      ],
+      [
+        5,
+        20
+      ]
+    ],
+    "accuracy": 0.85,
+    "precision": 0.8333333333333334,
+    "recall": 0.8,
+    "f1": 0.8163265306122449,
+    "false_positive_rate": 0.11428571428571428,
+    "false_negative_rate": 0.2
+  },
+  "int8_rtl": {
+    "confusion_matrix": [
+      [
+        31,
+        4
+      ],
+      [
+        5,
+        20
+      ]
+    ],
+    "accuracy": 0.85,
+    "precision": 0.8333333333333334,
+    "recall": 0.8,
+    "f1": 0.8163265306122449,
+    "false_positive_rate": 0.11428571428571428,
+    "false_negative_rate": 0.2
+  },
+  "rtl_tiles": 480,
+  "rtl_reference_mismatches": 0
+}

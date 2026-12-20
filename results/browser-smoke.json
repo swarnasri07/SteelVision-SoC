@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Start and pause actual RTL, inspect a tile, and toggle its overlay",
+    "Run verification and download the actual VCD and engineering report",
+    "Load performance, filter the event log, and download measured RTL records",
+    "Reset, switch to the software reference, and inspect a PNG upload",
+    "Switch to the real-image model and simulate a SteelBlastQC source",
+    "Verify session persistence and mobile layout without page overflow"
+  ]
+}

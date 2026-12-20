@@ -1,0 +1,558 @@
+{
+  "dataset": "SteelBlastQC V1 (DataverseNL)",
+  "doi": "https://doi.org/10.34894/EKZNN0",
+  "license": "CC BY 4.0",
+  "seed": 2026,
+  "evaluation": "External zero-shot diagnostic, max of eight RTL tile logits per labeled image",
+  "original_images": 64,
+  "rtl_tiles": 512,
+  "rtl_reference_mismatches": 0,
+  "binary_at_zero": {
+    "confusion_matrix": [
+      [
+        2,
+        30
+      ],
+      [
+        3,
+        29
+      ]
+    ],
+    "accuracy": 0.484375,
+    "precision": 0.4915254237288136,
+    "recall": 0.90625,
+    "f1": 0.6373626373626373,
+    "false_positive_rate": 0.9375,
+    "false_negative_rate": 0.09375
+  },
+  "accept_reject_cutoffs": [
+    0.35,
+    0.65
+  ],
+  "sort_counts_by_ground_truth": {
+    "good": {
+      "REJECT": 27,
+      "REVIEW": 3,
+      "ACCEPT": 2
+    },
+    "not-good": {
+      "ACCEPT": 3,
+      "REJECT": 28,
+      "REVIEW": 1
+    }
+  },
+  "images": [
+    {
+      "file_id": 479428,
+      "file": "slice031_005.png",
+      "label": "good",
+      "sha1": "ce6b570f0a5d9a2c18675889fb5bc41884746b4a",
+      "integer_score": 2261,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 479494,
+      "file": "slice025_009.png",
+      "label": "good",
+      "sha1": "5d907354b22e2a40c600feb4a8f71d474eee9645",
+      "integer_score": 2485,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 479527,
+      "file": "slice003_008.png",
+      "label": "good",
+      "sha1": "0f603e89697e1c5c79d28b1c25587d1411225f03",
+      "integer_score": 54,
+      "decision": "REVIEW"
+    },
+    {
+      "file_id": 479566,
+      "file": "slice020_007.png",
+      "label": "good",
+      "sha1": "9059978ff43872ffaf1d23027e8eb938c04d451a",
+      "integer_score": 1841,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 479622,
+      "file": "slice018_008.png",
+      "label": "good",
+      "sha1": "c32138ab83fadfbb1c54a5d178a8f50972b4e42b",
+      "integer_score": 1568,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 479667,
+      "file": "slice033_007.png",
+      "label": "good",
+      "sha1": "36de4fbf7767ea2e032c1a9e33db1af8b1a86986",
+      "integer_score": 1021,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 479827,
+      "file": "slice031_010.png",
+      "label": "good",
+      "sha1": "353be3af3f0df5fc998207f91693699f0b054d24",
+      "integer_score": 2075,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 479864,
+      "file": "slice011_000.png",
+      "label": "good",
+      "sha1": "11f140db67a18cc7b5cdb338be14df46e976be64",
+      "integer_score": -73,
+      "decision": "ACCEPT"
+    },
+    {
+      "file_id": 479879,
+      "file": "slice002_007.png",
+      "label": "good",
+      "sha1": "4f018ee3a2101ccca24073f1ee8fb2eaf429ac12",
+      "integer_score": 1458,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 479888,
+      "file": "slice004_008.png",
+      "label": "good",
+      "sha1": "359623f50c12572c8774664351cfe3ab73e6798b",
+      "integer_score": 54,
+      "decision": "REVIEW"
+    },
+    {
+      "file_id": 480001,
+      "file": "slice001_008.png",
+      "label": "good",
+      "sha1": "30858d12142935272ac4587658d76448347be67f",
+      "integer_score": -73,
+      "decision": "ACCEPT"
+    },
+    {
+      "file_id": 480125,
+      "file": "slice017_012.png",
+      "label": "good",
+      "sha1": "f9fb7b5edcfb32851fe1f995953e7a20b7cd8c35",
+      "integer_score": 1989,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480147,
+      "file": "slice017_005.png",
+      "label": "good",
+      "sha1": "d4ab2128e5227dbf5377664e14043f2979ca71b7",
+      "integer_score": 2145,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480263,
+      "file": "slice017_009.png",
+      "label": "good",
+      "sha1": "9c61d9456e168b9e054abb963c113efbeb38fa7f",
+      "integer_score": 1852,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480287,
+      "file": "slice029_013.png",
+      "label": "good",
+      "sha1": "e732f6164ad107f459c5c2353da941d2acbddd1a",
+      "integer_score": 1578,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480327,
+      "file": "slice037_013.png",
+      "label": "good",
+      "sha1": "6a6fa2ea707d2a0c0ff00cb8614855db16bfad9d",
+      "integer_score": 1246,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480330,
+      "file": "slice042_002.png",
+      "label": "good",
+      "sha1": "4d672a0effd30f2a98232e5881d5ba614f756a10",
+      "integer_score": 650,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480375,
+      "file": "slice022_008.png",
+      "label": "good",
+      "sha1": "4bcc6f35a304dc0f1e5e78d57652762192bbc239",
+      "integer_score": 2116,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480418,
+      "file": "slice003_015.png",
+      "label": "good",
+      "sha1": "1df390f71c2d1b5a4e084153987eca7cceecc026",
+      "integer_score": 142,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480442,
+      "file": "slice041_000.png",
+      "label": "good",
+      "sha1": "8487d6aab00385c82ed8d82fadadc314aa357f71",
+      "integer_score": 992,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480455,
+      "file": "slice009_014.png",
+      "label": "good",
+      "sha1": "b50ee016b678bd17f92b774dd08f9035418c3b93",
+      "integer_score": 973,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480556,
+      "file": "slice024_012.png",
+      "label": "good",
+      "sha1": "01ecc9f5625f12825a6b9348d5fb242cc41f19dd",
+      "integer_score": 660,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480628,
+      "file": "slice006_012.png",
+      "label": "good",
+      "sha1": "606ec26235b0f7c4bd5b060083559873ff687ba7",
+      "integer_score": 445,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480711,
+      "file": "slice004_005.png",
+      "label": "good",
+      "sha1": "25f64d956f5027179839c7bfc731302a19671947",
+      "integer_score": 1677,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480802,
+      "file": "slice002_012.png",
+      "label": "good",
+      "sha1": "9ad0ee2f710fafd169aab0934c8c33a248d2c1c6",
+      "integer_score": 181,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480818,
+      "file": "slice042_003.png",
+      "label": "good",
+      "sha1": "31c0f58f2afe0380024efbd7939531f612fd1513",
+      "integer_score": 689,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480858,
+      "file": "slice021_000.png",
+      "label": "good",
+      "sha1": "6713b4ab2568bfec8a586057debdff5f9318bd32",
+      "integer_score": 2262,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480865,
+      "file": "slice012_000.png",
+      "label": "good",
+      "sha1": "e5760f7e4fafb60c83313ff2f097a1d9ef559c2d",
+      "integer_score": 435,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480905,
+      "file": "slice022_001.png",
+      "label": "good",
+      "sha1": "18e08d36d18b3cad4a224f1a5c4cbd9d98174fed",
+      "integer_score": 2067,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480907,
+      "file": "slice008_005.png",
+      "label": "good",
+      "sha1": "4682974b352b4df8df1641bb9d547c0bc829e879",
+      "integer_score": 1491,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480937,
+      "file": "slice004_012.png",
+      "label": "good",
+      "sha1": "b720bd270a2ab244c5a4326b1e431d55b8363601",
+      "integer_score": 54,
+      "decision": "REVIEW"
+    },
+    {
+      "file_id": 480994,
+      "file": "slice041_004.png",
+      "label": "good",
+      "sha1": "cb69b1c02f7f096204712e04b817c5411decf47e",
+      "integer_score": 1031,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 479399,
+      "file": "slice011_007.png",
+      "label": "not-good",
+      "sha1": "05447c3032877b20fa26de99f1ab22d0fedd67bf",
+      "integer_score": -73,
+      "decision": "ACCEPT"
+    },
+    {
+      "file_id": 479502,
+      "file": "slice004_012.png",
+      "label": "not-good",
+      "sha1": "5894ad6b38cd77993f8eae6054092f050b35d38c",
+      "integer_score": 2189,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 479533,
+      "file": "slice008_003.png",
+      "label": "not-good",
+      "sha1": "c78c0302dbe204d3ed527d428cf30c7c28e2b00c",
+      "integer_score": 1253,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 479726,
+      "file": "slice019_011.png",
+      "label": "not-good",
+      "sha1": "189d9be23a7bdc45735bfa4eee92e0a572613ee2",
+      "integer_score": 2403,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 479867,
+      "file": "slice033_011.png",
+      "label": "not-good",
+      "sha1": "813bfeeafdb463f680918ffdf65266eac60b086b",
+      "integer_score": 3809,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 479917,
+      "file": "slice029_011.png",
+      "label": "not-good",
+      "sha1": "e583d30aeef39c1b0e471caafb0a4b8d4ae3a2a8",
+      "integer_score": 4139,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 479943,
+      "file": "slice017_001.png",
+      "label": "not-good",
+      "sha1": "dfb1d31cc93768dcff1699519e9fb9c60afe765e",
+      "integer_score": 1403,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 479946,
+      "file": "slice054_011.png",
+      "label": "not-good",
+      "sha1": "90b437712d0a540d532b7bceb161fc4c7c83f886",
+      "integer_score": 6704,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480089,
+      "file": "slice001_003.png",
+      "label": "not-good",
+      "sha1": "986fe96df7ee2fd1da47250d1a15976db804ca22",
+      "integer_score": 1234,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480102,
+      "file": "slice005_010.png",
+      "label": "not-good",
+      "sha1": "d5c7eada83265e77ce70463080acf0000405f9e0",
+      "integer_score": 279,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480114,
+      "file": "slice017_002.png",
+      "label": "not-good",
+      "sha1": "4c7bb83235655f7070df3971997f21c7b19b7cdf",
+      "integer_score": -200,
+      "decision": "ACCEPT"
+    },
+    {
+      "file_id": 480171,
+      "file": "slice016_011.png",
+      "label": "not-good",
+      "sha1": "7610912574c0e267204f6c22b916b017436c604f",
+      "integer_score": 3820,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480193,
+      "file": "slice005_009.png",
+      "label": "not-good",
+      "sha1": "7c794aeab8fea43865235af87682c5b5aefb7be7",
+      "integer_score": 2850,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480283,
+      "file": "slice013_008.png",
+      "label": "not-good",
+      "sha1": "1f898b5ad1b5e5f4845bb990253b48dde85daa90",
+      "integer_score": 1048,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480284,
+      "file": "slice027_003.png",
+      "label": "not-good",
+      "sha1": "ff02f2cd5f3db8879fed4283ec4a0a6cfa70587b",
+      "integer_score": 6606,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480295,
+      "file": "slice057_007.png",
+      "label": "not-good",
+      "sha1": "d7cf8ffac6672814c9638174699f0ce29469b41b",
+      "integer_score": 5536,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480314,
+      "file": "slice014_006.png",
+      "label": "not-good",
+      "sha1": "dce37b05cb303d1655f961bb653e65d539ce9fd1",
+      "integer_score": 3798,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480379,
+      "file": "slice002_010.png",
+      "label": "not-good",
+      "sha1": "31a24919ba1101ffe047b9d500fdb4cd31a2edd0",
+      "integer_score": 54,
+      "decision": "REVIEW"
+    },
+    {
+      "file_id": 480457,
+      "file": "slice010_005.png",
+      "label": "not-good",
+      "sha1": "96958db410d930789cac067cbacf12175cbf3a50",
+      "integer_score": 885,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480483,
+      "file": "slice014_009.png",
+      "label": "not-good",
+      "sha1": "0c1618a8803c56a2f286adf14451f5c4d5b1090b",
+      "integer_score": 3300,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480507,
+      "file": "slice004_004.png",
+      "label": "not-good",
+      "sha1": "be2342c18b4b3339492c911d986ffebfd98b1ab9",
+      "integer_score": 5842,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480567,
+      "file": "slice046_000.png",
+      "label": "not-good",
+      "sha1": "4db9185826051e610ee8130d3797c29bc0469930",
+      "integer_score": 4229,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480591,
+      "file": "slice005_015.png",
+      "label": "not-good",
+      "sha1": "c090cf1f10ba04f36c4cf4edd2ed1152757cec7b",
+      "integer_score": -200,
+      "decision": "ACCEPT"
+    },
+    {
+      "file_id": 480622,
+      "file": "slice027_000.png",
+      "label": "not-good",
+      "sha1": "6cfb2fb31d9c6aec549ab08c24203675f224c214",
+      "integer_score": 3143,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480723,
+      "file": "slice043_004.png",
+      "label": "not-good",
+      "sha1": "80c84862c8eaf254c32761272edd6b6752fb7829",
+      "integer_score": 5559,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480782,
+      "file": "slice000_009.png",
+      "label": "not-good",
+      "sha1": "9d60200086e3fac3264f330db81e3d1ffd0db8df",
+      "integer_score": 1560,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480790,
+      "file": "slice015_005.png",
+      "label": "not-good",
+      "sha1": "c41b7b1e71dd4a7e4c4759a4254bc1a4d7b3b3c6",
+      "integer_score": 836,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480812,
+      "file": "slice055_009.png",
+      "label": "not-good",
+      "sha1": "32946464946322882242ac7ccf81f1431a66b294",
+      "integer_score": 1781,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480828,
+      "file": "slice023_007.png",
+      "label": "not-good",
+      "sha1": "e1d4cb2a9e96bd6b7f1cf9d8c00bd592d6885e43",
+      "integer_score": 83,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480884,
+      "file": "slice015_000.png",
+      "label": "not-good",
+      "sha1": "eb3c9210fe72d05e38ad5743df9c368271afec0b",
+      "integer_score": 2361,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 480896,
+      "file": "slice005_006.png",
+      "label": "not-good",
+      "sha1": "fb57e3961ba69c4eeb922355eb187ef42a776345",
+      "integer_score": 416,
+      "decision": "REJECT"
+    },
+    {
+      "file_id": 481028,
+      "file": "slice032_003.png",
+      "label": "not-good",
+      "sha1": "cfbf97f888ab01c11b934529e6e56be909591be2",
+      "integer_score": 4326,
+      "decision": "REJECT"
+    }
+  ]
+}

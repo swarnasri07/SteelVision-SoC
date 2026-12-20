@@ -1,0 +1,2 @@
+UNIT PASS: 12 arithmetic cases, 9 decisions and reset
+D:\new_chelli\SteelVision-SoC\verification\tb_units.sv:117: $finish called at 560000 (1ps)

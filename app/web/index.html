@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101315">
+  <title>SteelVision · Inspection console</title>
+  <link rel="icon" type="image/png" href="/assets/icon.png">
+  <link rel="stylesheet" href="/assets/dashboard.css">
+  <script type="module" src="/assets/dashboard.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to inspection console</a>
+<div class="shell">
+  <aside class="rail">
+    <a class="brand" href="#overview" aria-label="SteelVision overview">
+      <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span><strong>SteelVision</strong><small>Inspection console</small></span>
+    </a>
+    <nav aria-label="Console">
+      <a href="#overview" data-page="overview"><span aria-hidden="true">▦</span>Overview</a>
+      <a href="#hardware" data-page="hardware"><span aria-hidden="true">▣</span>Hardware</a>
+      <a href="#performance" data-page="performance"><span aria-hidden="true">▥</span>Performance</a>
+      <a href="#history" data-page="history"><span aria-hidden="true">≡</span>Event log</a>
+    </nav>
+    <div class="rail-foot"><span class="status-dot"></span><div><strong>Local simulator</strong><small>SteelVision-SoC</small></div></div>
+  </aside>
+
+  <main id="main">
+    <div class="topbar"><span class="breadcrumb">Inspection / <strong id="crumb">Overview</strong></span><span class="pill"><i></i> Simulation</span></div>
+    <div id="notice" class="notice" role="alert" hidden></div>
+
+    <section id="overview" class="pane" aria-labelledby="overview-title">
+      <header class="page-heading">
+        <div><h1 id="overview-title">Inspection overview</h1><p>Inspect steel surfaces and route sheets on the virtual line.</p></div>
+        <div class="overview-actions">
+          <div class="line-status" id="line-status"><i></i><span>Connecting</span></div>
+          <div class="mobile-actions">
+            <button type="button" id="mobile-run" class="button primary" disabled>Start inspection</button>
+            <button type="button" id="mobile-pause" class="button secondary" disabled hidden>Pause</button>
+          </div>
+        </div>
+      </header>
+
+      <div class="summary-grid" aria-label="Inspection totals">
+        <article class="summary"><span>Total inspected</span><strong id="total">—</strong><small id="flag-rate">Defect flag rate —</small></article>
+        <article class="summary" data-tone="accept"><span><i></i> Accepted</span><strong id="accepted">—</strong><small>Dispatch</small></article>
+        <article class="summary" data-tone="review"><span><i></i> Manual review</span><strong id="reviewed">—</strong><small>Review bay</small></article>
+        <article class="summary" data-tone="reject"><span><i></i> Rejected</span><strong id="rejected">—</strong><small>Reject chute</small></article>
+      </div>
+
+      <div class="workspace">
+        <div class="left-stack">
+          <article class="panel camera-panel">
+            <header class="panel-head">
+              <div class="panel-title"><span aria-hidden="true">⊞</span><h2>Surface camera</h2></div>
+              <button id="grid-toggle" class="button subtle" type="button" aria-pressed="true">Tile overlay</button>
+            </header>
+            <div class="camera-body">
+              <div class="viewer" id="viewer">
+                <img id="frame" alt="Preprocessed grayscale steel surface" hidden>
+                <div class="tile-grid" id="tiles" aria-label="Eight inspection tiles"></div>
+                <div class="frame-corners" aria-hidden="true"></div>
+                <span class="frame-empty" id="frame-empty">Waiting for a camera source</span>
+              </div>
+              <div class="camera-caption">
+                <div><strong id="frame-label">No frame</strong><small id="frame-id">Camera preview</small></div>
+                <span class="mono camera-size">64 × 32 px / 8 tiles</span>
+              </div>
+            </div>
+            <div class="decision-row" id="decision-row">
+              <div class="decision-signal"><i></i><div><strong id="decision">Awaiting inspection</strong><small id="destination">Start the line to score this sheet.</small></div></div>
+              <div class="peak"><small id="score-label">Peak defect score</small><strong id="peak">—</strong></div>
+            </div>
+            <div id="tile-detail" class="tile-detail" hidden></div>
+          </article>
+
+          <article class="panel process-panel">
+            <header class="panel-head"><div class="panel-title"><span aria-hidden="true">⇢</span><h2>Conveyor flow</h2></div><span id="capacity" class="muted mono">Host capacity —</span></header>
+            <ol class="process" id="process">
+              <li><span>1</span>Infeed</li><li><span>2</span>Camera</li><li><span>3</span>Inference</li><li><span>4</span>Sorting</li>
+            </ol>
+          </article>
+        </div>
+
+        <div class="right-stack">
+          <article class="panel controls">
+            <header class="panel-head"><div class="panel-title"><span aria-hidden="true">⊟</span><h2>Line controls</h2></div><button type="button" id="reset" class="button subtle">Reset</button></header>
+            <div class="control-body">
+              <div class="control-row"><label for="model">Inspection model</label><select id="model" data-setting></select></div>
+              <fieldset class="mode-field">
+                <legend>Execution mode</legend>
+                <div class="segments">
+                  <label><input type="radio" name="mode" value="RTL" data-setting><span>RTL simulation</span></label>
+                  <label><input type="radio" name="mode" value="Software" data-setting><span>Software reference</span></label>
+                </div>
+              </fieldset>
+              <div class="control-row">
+                <div class="range-heading"><label for="speed">Conveyor interval</label><output id="speed-out" for="speed">1.5 s</output></div>
+                <input type="range" id="speed" min=".5" max="5" step=".5" value="1.5" data-setting>
+              </div>
+              <div class="quality">
+                <h3>Quality thresholds</h3>
+                <div class="thresholds">
+                  <div><div class="range-heading"><label for="accept">Accept ≤</label><output id="accept-out" for="accept">35%</output></div><input type="range" id="accept" min="5" max="49" value="35" data-setting></div>
+                  <div><div class="range-heading"><label for="reject">Reject ≥</label><output id="reject-out" for="reject">65%</output></div><input type="range" id="reject" min="51" max="95" value="65" data-setting></div>
+                </div>
+                <p>Scores between the limits go to manual review.</p>
+              </div>
+              <div class="run-controls">
+                <button type="button" id="run" class="button primary" disabled><span aria-hidden="true">▸</span><span id="run-label">Start inspection</span></button>
+                <button type="button" id="pause" class="button secondary" disabled>Pause</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel sources-card">
+            <header class="panel-head"><div class="panel-title"><span aria-hidden="true">▤</span><h2>Camera sources</h2></div><button type="button" id="open-sources" class="button subtle">Manage</button></header>
+            <ul id="queue"></ul>
+            <p class="source-note" id="source-note"></p>
+          </article>
+        </div>
+      </div>
+
+      <article class="panel recent">
+        <header class="panel-head"><div class="panel-title"><span aria-hidden="true">≡</span><h2>Recent inspections</h2></div><a href="#history" class="button subtle">View event log <span aria-hidden="true">↗</span></a></header>
+        <div id="recent-events"></div>
+      </article>
+    </section>
+
+    <section id="hardware" class="pane" aria-labelledby="hardware-title" hidden>
+      <header class="page-heading"><div><h1 id="hardware-title">Hardware</h1><p>RTL timing, bit-exact verification, and FPGA resource mapping.</p></div><button id="verify" class="button primary" type="button">Run RTL verification</button></header>
+      <div id="hardware-content"></div>
+    </section>
+
+    <section id="performance" class="pane" aria-labelledby="performance-title" hidden>
+      <header class="page-heading"><div><h1 id="performance-title">Model performance</h1><p>Held-out synthetic evaluation and the SteelBlastQC real-image pilot.</p></div></header>
+      <div id="performance-content"></div>
+    </section>
+
+    <section id="history" class="pane" aria-labelledby="history-title" hidden>
+      <header class="page-heading"><div><h1 id="history-title">Event log</h1><p>Inspection decisions, source images, and measured RTL cycles for this run.</p></div>
+        <a class="button primary" href="/api/download/history">Download CSV <span aria-hidden="true">↓</span></a></header>
+      <article class="panel">
+        <header class="panel-head"><h2>Inspection history</h2><label class="filter">Decision
+          <select id="history-filter"><option value="">All decisions</option><option>ACCEPT</option><option>REVIEW</option><option>REJECT</option><option>FAULT</option></select>
+        </label></header>
+        <div id="all-events"></div>
+      </article>
+    </section>
+  </main>
+</div>
+
+<dialog id="sources-dialog" aria-labelledby="sources-title">
+  <header class="panel-head"><h2 id="sources-title">Camera sources</h2><form method="dialog"><button class="button subtle">Close</button></form></header>
+  <div class="dialog-body">
+    <p>Choose the images to cycle through on the virtual line.</p>
+    <fieldset id="source-options"><legend class="visually-hidden">Feed images</legend></fieldset>
+    <label class="file-label">Upload a local image <input type="file" id="upload" accept="image/png,image/jpeg,image/bmp,image/webp"></label>
+    <small>PNG, JPEG, BMP or WebP · Up to 12 MB</small>
+    <p id="source-error" role="alert" hidden></p>
+    <button type="button" id="apply-sources" class="button primary">Apply sources</button>
+  </div>
+</dialog>
+</body>
+</html>
